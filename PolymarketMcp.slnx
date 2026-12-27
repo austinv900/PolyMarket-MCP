@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PolymarketMcp.Server/PolymarketMcp.Server.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PolymarketMcp.Tests/PolymarketMcp.Tests.csproj" />
+  </Folder>
+</Solution>
